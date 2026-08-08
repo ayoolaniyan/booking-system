@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.omobola</groupId>
+    <artifactId>booking-system</artifactId>
+    <version>0.1.0-SNAPSHOT</version>
+  </parent>
+
+  <artifactId>booking-events</artifactId>
+  <name>booking-events</name>
+  <description>Public, versioned event contract. Plain Java - no Spring, no JPA. This is the ONLY integration surface between services.</description>
+
+  <!-- Plain jar: no spring-boot-maven-plugin repackaging -->
+</project>
